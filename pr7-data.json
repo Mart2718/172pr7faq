@@ -153,6 +153,39 @@
         "faq-11",
         "faq-12"
       ]
+    },
+    {
+      "id": "vid-4",
+      "title": "Ex: Find the Intercepts, Asymptotes, and Hole of a Rational Function",
+      "url": "https://youtu.be/UnVZs2EaEjI",
+      "description": "Factors the top and bottom to find the hole, the vertical asymptote, the zeros, and the y-intercept of a rational function.",
+      "category": "full-graphing",
+      "relatedFaqs": [
+        "faq-2",
+        "faq-3",
+        "faq-7"
+      ]
+    },
+    {
+      "id": "vid-5",
+      "title": "Ex: Determine Horizontal Asymptotes of Rational Functions",
+      "url": "https://youtu.be/A1tApZSE8nI",
+      "description": "Compares the degrees of the numerator and denominator to find the horizontal asymptote: lower on top, equal degrees, or higher on top.",
+      "category": "domain-and-features",
+      "relatedFaqs": [
+        "faq-4",
+        "faq-5"
+      ]
+    },
+    {
+      "id": "vid-6",
+      "title": "Determine the Domain and Range of Rational Functions From Graphs",
+      "url": "https://youtu.be/DNEjNrVd6Sg",
+      "description": "Reads the domain and range of rational functions from their graphs, using the asymptotes. (Extension)",
+      "category": "domain-and-features",
+      "relatedFaqs": [
+        "faq-19"
+      ]
     }
   ],
   "apps": [],
